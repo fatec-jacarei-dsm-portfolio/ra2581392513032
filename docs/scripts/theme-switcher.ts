@@ -33,10 +33,6 @@ const navLinksContainer = document.getElementById('nav-links') as HTMLElement | 
 mobileMenuToggle?.addEventListener('click', () => {
     const isOpened = navLinksContainer?.classList.toggle('nav-open') ?? false;
     mobileMenuToggle.setAttribute('aria-expanded', isOpened ? 'true' : 'false');
-    const icon = mobileMenuToggle.querySelector('i');
-    if (icon) {
-        icon.className = isOpened ? 'fas fa-times' : 'fas fa-bars';
-    }
 });
 
 // Fechar menu mobile ao clicar em um link
@@ -44,10 +40,6 @@ navLinksContainer?.querySelectorAll('a').forEach((link) => {
     link.addEventListener('click', () => {
         navLinksContainer.classList.remove('nav-open');
         mobileMenuToggle?.setAttribute('aria-expanded', 'false');
-        const icon = mobileMenuToggle?.querySelector('i');
-        if (icon) {
-            icon.className = 'fas fa-bars';
-        }
     });
 });
 

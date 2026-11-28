@@ -32,10 +32,6 @@ var navLinksContainer = document.getElementById('nav-links');
 mobileMenuToggle?.addEventListener('click', function () {
     var isOpened = navLinksContainer ? navLinksContainer.classList.toggle('nav-open') : false;
     mobileMenuToggle.setAttribute('aria-expanded', isOpened ? 'true' : 'false');
-    var icon = mobileMenuToggle.querySelector('i');
-    if (icon) {
-        icon.className = isOpened ? 'fas fa-times' : 'fas fa-bars';
-    }
 });
 
 // Fechar menu mobile ao clicar em um link
@@ -45,10 +41,6 @@ navLinksContainer?.querySelectorAll('a').forEach(function (link) {
             navLinksContainer.classList.remove('nav-open');
         }
         mobileMenuToggle?.setAttribute('aria-expanded', 'false');
-        var icon = mobileMenuToggle?.querySelector('i');
-        if (icon) {
-            icon.className = 'fas fa-bars';
-        }
     });
 });
 
